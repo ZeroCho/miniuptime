@@ -1,0 +1,14 @@
+{
+  "name": "miniuptime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node src/check-now.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  }
+}

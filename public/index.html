@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MiniUptime</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">site monitor</p>
+        <h1>MiniUptime</h1>
+      </div>
+      <button id="run-checks" type="button">전체 체크</button>
+    </header>
+
+    <main>
+      <section class="summary" aria-label="요약">
+        <div>
+          <span id="summary-up">0</span>
+          <small>정상</small>
+        </div>
+        <div>
+          <span id="summary-down">0</span>
+          <small>장애</small>
+        </div>
+        <div>
+          <span id="summary-slow">0</span>
+          <small>느림</small>
+        </div>
+      </section>
+
+      <section>
+        <h2>감시 대상</h2>
+        <div id="targets" class="target-grid" aria-live="polite"></div>
+      </section>
+
+      <section>
+        <h2>알림 로그</h2>
+        <div id="alerts" class="alerts"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
